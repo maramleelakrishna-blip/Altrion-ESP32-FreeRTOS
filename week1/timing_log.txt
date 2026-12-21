@@ -1,0 +1,120 @@
+entry 0x400805dc
+FreeRTOS Sensor Hub Started
+[545 ms] Heartbeat Task | Period: 0 ms
+System uptime: 546 ms | Free heap: 321560 bytes
+[546 ms] Report Task | Period: 0 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[558 ms] Sensor Task | Period: 0 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[1047 ms] Sensor Task | Period: 489 ms
+[1545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[1547 ms] Sensor Task | Period: 500 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[2047 ms] Sensor Task | Period: 500 ms
+[2545 ms] Heartbeat Task | Period: 1000 ms
+System uptime: 2545 ms | Free heap: 321296 bytes
+[2546 ms] Report Task | Period: 2000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[2558 ms] Sensor Task | Period: 511 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[3047 ms] Sensor Task | Period: 489 ms
+[3545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[3547 ms] Sensor Task | Period: 500 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[4047 ms] Sensor Task | Period: 500 ms
+[4545 ms] Heartbeat Task | Period: 1000 ms
+System uptime: 4545 ms | Free heap: 321296 bytes
+[4546 ms] Report Task | Period: 2000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[4558 ms] Sensor Task | Period: 511 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[5047 ms] Sensor Task | Period: 489 ms
+[5545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[5547 ms] Sensor Task | Period: 500 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[6047 ms] Sensor Task | Period: 500 ms
+[6545 ms] Heartbeat Task | Period: 1000 ms
+System uptime: 6545 ms | Free heap: 321296 bytes
+[6546 ms] Report Task | Period: 2000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[6558 ms] Sensor Task | Period: 511 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[7047 ms] Sensor Task | Period: 489 ms
+[7545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[7547 ms] Sensor Task | Period: 500 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[8047 ms] Sensor Task | Period: 500 ms
+[8545 ms] Heartbeat Task | Period: 1000 ms
+System uptime: 8545 ms | Free heap: 321296 bytes
+[8546 ms] Report Task | Period: 2000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[8558 ms] Sensor Task | Period: 511 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[9047 ms] Sensor Task | Period: 489 ms
+[9545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[9547 ms] Sensor Task | Period: 500 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[10047 ms] Sensor Task | Period: 500 ms
+[10545 ms] Heartbeat Task | Period: 1000 ms
+System uptime: 10545 ms | Free heap: 321296 bytes
+[10546 ms] Report Task | Period: 2000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[10557 ms] Sensor Task | Period: 510 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[11047 ms] Sensor Task | Period: 490 ms
+[11545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[11547 ms] Sensor Task | Period: 500 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[12047 ms] Sensor Task | Period: 500 ms
+[12545 ms] Heartbeat Task | Period: 1000 ms
+System uptime: 12545 ms | Free heap: 321296 bytes
+[12546 ms] Report Task | Period: 2000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[12557 ms] Sensor Task | Period: 510 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[13047 ms] Sensor Task | Period: 490 ms
+[13545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[13547 ms] Sensor Task | Period: 500 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[14047 ms] Sensor Task | Period: 500 ms
+[14545 ms] Heartbeat Task | Period: 1000 ms
+System uptime: 14545 ms | Free heap: 321296 bytes
+[14546 ms] Report Task | Period: 2000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[14557 ms] Sensor Task | Period: 510 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[15047 ms] Sensor Task | Period: 490 ms
+[15545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[15547 ms] Sensor Task | Period: 500 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[16047 ms] Sensor Task | Period: 500 ms
+[16545 ms] Heartbeat Task | Period: 1000 ms
+System uptime: 16545 ms | Free heap: 321296 bytes
+[16546 ms] Report Task | Period: 2000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[16557 ms] Sensor Task | Period: 510 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[17047 ms] Sensor Task | Period: 490 ms
+[17545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[17547 ms] Sensor Task | Period: 500 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[18047 ms] Sensor Task | Period: 500 ms
+[18545 ms] Heartbeat Task | Period: 1000 ms
+System uptime: 18545 ms | Free heap: 321296 bytes
+[18546 ms] Report Task | Period: 2000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[18557 ms] Sensor Task | Period: 510 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[19047 ms] Sensor Task | Period: 490 ms
+[19545 ms] Heartbeat Task | Period: 1000 ms
+MPU6050: X=0.00 Y=0.00 Z=1.00 g
+[19547 ms] Sensor Task | Period: 500 ms

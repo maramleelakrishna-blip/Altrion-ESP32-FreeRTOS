@@ -1,0 +1,55 @@
+
+{
+  "version": 1,
+  "author": "Leelakrishna Maram",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "mpu",
+      "top": -30,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 140,
+      "left": 250,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": -80,
+      "left": -130,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 10,
+      "left": -130,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    ["mpu:VCC", "esp:3V3", "red", []],
+    ["mpu:GND", "esp:GND.1", "black", []],
+    ["mpu:SDA", "esp:21", "green", []],
+    ["mpu:SCL", "esp:22", "blue", []],
+    ["btn:1.l", "esp:4", "orange", []],
+    ["btn:2.l", "esp:GND.2", "black", []],
+    ["esp:2", "r1:1", "green", []],
+    ["r1:2", "led:A", "green", []],
+    ["led:C", "esp:GND.1", "black", []]
+  ],
+  "dependencies": {}
+}
