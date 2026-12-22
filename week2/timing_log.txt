@@ -1,0 +1,5 @@
+Get-Clipboard -Raw | Set-Content week2\timing_log.txt
+
+--- WITHOUT MUTEX ---
+Add-Content week2\timing_log.txt "`n--- WITHOUT MUTEX ---"
+Get-Clipboard -Raw | Add-Content week2\timing_log.txt
