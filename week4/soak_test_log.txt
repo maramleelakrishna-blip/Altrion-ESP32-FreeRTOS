@@ -1,0 +1,3874 @@
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+Arduino ESP32 Core: 4.0.0
+[BOOT] Reset reason: 1
+E (29) task_wdt: esp_task_wdt_init(517): TWDT already initialized
+[WDT] Watchdog configured successfully
+[WDT] Timeout: 10000 ms
+================================
+Altrion FreeRTOS Sensor Hub
+Week 4 - Reliability and Demo
+================================
+E (143) esp_littlefs: ../managed_components/joltwallet__littlefs/src/littlefs/lfs.c:1383:error: Corrupted dir pair at {0x0, 0x1}
+
+E (152) esp_littlefs: mount failed,  (-84)
+E (156) esp_littlefs: Failed to initialize LittleFS
+[LittleFS] Mounted successfully
+Total storage: 2031616 bytes
+Used storage: 8192 bytes
+[I2C] MPU6050 detected
+[I2C] MPU6050 wake status: 0
+[WDT] Sensor task registered
+[1741 ms] Heartbeat Task | Period: 0 ms
+[1741 ms] Sensor Task | Period: 0 ms
+[LittleFS] Logger task started
+All six tasks started successfully
+Button interrupt enabled
+[SOAK] Reliability monitor enabled - 3600000 ms
+[MQTT] Network task started
+[WiFi] Connected, IP=10.10.0.2
+[MQTT] Connecting to broker...
+[MQTT] Broker connected
+[10241 ms] Sensor Task | Period: 500 ms
+[10241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":10241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 10241 ms | File size: 384 bytes
+[10740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 10040
+Free heap: 192716 | Minimum free heap: 184408 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=524 bytes (observed margin OK)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1688 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=21 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=20 Storage errors=0 Rotations=0
+MQTT publish successes (QoS0)=21 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[20241 ms] Sensor Task | Period: 500 ms
+[20241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":20241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 20241 ms | File size: 804 bytes
+[20740 ms] Heartbeat Task | Period: 1000 ms
+[30241 ms] Sensor Task | Period: 500 ms
+[30241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":30241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 30241 ms | File size: 1224 bytes
+[30740 ms] Heartbeat Task | Period: 1000 ms
+[40241 ms] Sensor Task | Period: 500 ms
+[40241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":40241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 40241 ms | File size: 1644 bytes
+[40740 ms] Heartbeat Task | Period: 1000 ms
+[50241 ms] Sensor Task | Period: 500 ms
+[50241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":50241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 50241 ms | File size: 2064 bytes
+[50740 ms] Heartbeat Task | Period: 1000 ms
+[60241 ms] Sensor Task | Period: 500 ms
+[60241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":60241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 60241 ms | File size: 2484 bytes
+[60740 ms] Heartbeat Task | Period: 1000 ms
+[70241 ms] Sensor Task | Period: 500 ms
+[70241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":70241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 70241 ms | File size: 2904 bytes
+[70740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 70163
+Free heap: 188404 | Minimum free heap: 184408 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=524 bytes (observed margin OK)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1620 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=141 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=140 Storage errors=0 Rotations=0
+MQTT publish successes (QoS0)=141 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[80241 ms] Sensor Task | Period: 500 ms
+[80241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":80241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 80241 ms | File size: 3324 bytes
+[80740 ms] Heartbeat Task | Period: 1000 ms
+[90241 ms] Sensor Task | Period: 500 ms
+[90241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":90241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 90241 ms | File size: 3744 bytes
+[90740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[100241 ms] Sensor Task | Period: 500 ms
+[100241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 100241 ms | File size: 87 bytes
+[MQTT] Published: {"timestamp":100241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[100740 ms] Heartbeat Task | Period: 1000 ms
+[110241 ms] Sensor Task | Period: 500 ms
+[110241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":110241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 110241 ms | File size: 527 bytes
+[110740 ms] Heartbeat Task | Period: 1000 ms
+[120241 ms] Sensor Task | Period: 500 ms
+[120241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":120241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 120241 ms | File size: 967 bytes
+[120740 ms] Heartbeat Task | Period: 1000 ms
+[130241 ms] Sensor Task | Period: 500 ms
+[130241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":130241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 130241 ms | File size: 1407 bytes
+[130740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 130250
+Free heap: 193792 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=524 bytes (observed margin OK)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1560 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=261 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=261 Storage errors=0 Rotations=1
+MQTT publish successes (QoS0)=261 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[140241 ms] Sensor Task | Period: 500 ms
+[140241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":140241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 140241 ms | File size: 1847 bytes
+[140740 ms] Heartbeat Task | Period: 1000 ms
+[150241 ms] Sensor Task | Period: 500 ms
+[150241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":150241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 150241 ms | File size: 2287 bytes
+[150740 ms] Heartbeat Task | Period: 1000 ms
+[160241 ms] Sensor Task | Period: 500 ms
+[160241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":160241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 160241 ms | File size: 2727 bytes
+[160741 ms] Heartbeat Task | Period: 1000 ms
+[170241 ms] Sensor Task | Period: 500 ms
+[170241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":170241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 170241 ms | File size: 3167 bytes
+[170740 ms] Heartbeat Task | Period: 1000 ms
+[180241 ms] Sensor Task | Period: 500 ms
+[180241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":180241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 180241 ms | File size: 3607 bytes
+[180740 ms] Heartbeat Task | Period: 1000 ms
+[190241 ms] Sensor Task | Period: 500 ms
+[190241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":190241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 190241 ms | File size: 4047 bytes
+[190740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 190320
+Free heap: 195440 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1560 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=381 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=381 Storage errors=0 Rotations=1
+MQTT publish successes (QoS0)=381 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[LittleFS] Log rotated
+[200241 ms] Sensor Task | Period: 500 ms
+[200241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":200241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 200241 ms | File size: 397 bytes
+[200740 ms] Heartbeat Task | Period: 1000 ms
+[210241 ms] Sensor Task | Period: 500 ms
+[210241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":210241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 210241 ms | File size: 837 bytes
+[210740 ms] Heartbeat Task | Period: 1000 ms
+[220241 ms] Sensor Task | Period: 500 ms
+[220241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":220241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 220241 ms | File size: 1277 bytes
+[220740 ms] Heartbeat Task | Period: 1000 ms
+[230241 ms] Sensor Task | Period: 500 ms
+[230241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":230241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 230241 ms | File size: 1717 bytes
+[230740 ms] Heartbeat Task | Period: 1000 ms
+[240241 ms] Sensor Task | Period: 500 ms
+[240241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":240241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 240241 ms | File size: 2157 bytes
+[240740 ms] Heartbeat Task | Period: 1000 ms
+[250241 ms] Sensor Task | Period: 500 ms
+[250241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":250241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 250241 ms | File size: 2597 bytes
+[250740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 250391
+Free heap: 193792 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1560 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=501 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=501 Storage errors=0 Rotations=2
+MQTT publish successes (QoS0)=501 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[260241 ms] Sensor Task | Period: 500 ms
+[260241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":260241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 260241 ms | File size: 3037 bytes
+[260740 ms] Heartbeat Task | Period: 1000 ms
+[270241 ms] Sensor Task | Period: 500 ms
+[270241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":270241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 270241 ms | File size: 3477 bytes
+[270740 ms] Heartbeat Task | Period: 1000 ms
+[280241 ms] Sensor Task | Period: 500 ms
+[280241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":280241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 280241 ms | File size: 3917 bytes
+[280740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[290241 ms] Sensor Task | Period: 500 ms
+[290241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":290241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 290241 ms | File size: 265 bytes
+[290740 ms] Heartbeat Task | Period: 1000 ms
+[300241 ms] Sensor Task | Period: 500 ms
+[300241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":300241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 300241 ms | File size: 705 bytes
+[300740 ms] Heartbeat Task | Period: 1000 ms
+[310241 ms] Sensor Task | Period: 500 ms
+[310241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":310241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 310241 ms | File size: 1145 bytes
+[310740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 310461
+Free heap: 195440 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1540 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=621 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=621 Storage errors=0 Rotations=3
+MQTT publish successes (QoS0)=621 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[320241 ms] Sensor Task | Period: 500 ms
+[320241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":320241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 320241 ms | File size: 1585 bytes
+[320740 ms] Heartbeat Task | Period: 1000 ms
+[330241 ms] Sensor Task | Period: 500 ms
+[330241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":330241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 330241 ms | File size: 2025 bytes
+[330740 ms] Heartbeat Task | Period: 1000 ms
+[340241 ms] Sensor Task | Period: 500 ms
+[340241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":340241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 340241 ms | File size: 2465 bytes
+[340740 ms] Heartbeat Task | Period: 1000 ms
+[350241 ms] Sensor Task | Period: 500 ms
+[350241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":350241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 350241 ms | File size: 2905 bytes
+[350740 ms] Heartbeat Task | Period: 1000 ms
+[360241 ms] Sensor Task | Period: 500 ms
+[360241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":360241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 360241 ms | File size: 3345 bytes
+[360740 ms] Heartbeat Task | Period: 1000 ms
+[370241 ms] Sensor Task | Period: 500 ms
+[370241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":370241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 370241 ms | File size: 3785 bytes
+[370740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 370639
+Free heap: 188436 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1540 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=742 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=741 Storage errors=0 Rotations=3
+MQTT publish successes (QoS0)=742 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[LittleFS] Log rotated
+[380241 ms] Sensor Task | Period: 500 ms
+[380241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 380241 ms | File size: 133 bytes
+[MQTT] Published: {"timestamp":380241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[380740 ms] Heartbeat Task | Period: 1000 ms
+[390241 ms] Sensor Task | Period: 500 ms
+[390241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":390241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 390241 ms | File size: 573 bytes
+[390740 ms] Heartbeat Task | Period: 1000 ms
+[400241 ms] Sensor Task | Period: 500 ms
+[400241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":400241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 400241 ms | File size: 1013 bytes
+[400740 ms] Heartbeat Task | Period: 1000 ms
+[410241 ms] Sensor Task | Period: 500 ms
+[410241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":410241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 410241 ms | File size: 1453 bytes
+[410740 ms] Heartbeat Task | Period: 1000 ms
+[420241 ms] Sensor Task | Period: 500 ms
+[420241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":420241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 420241 ms | File size: 1893 bytes
+[420740 ms] Heartbeat Task | Period: 1000 ms
+[430241 ms] Sensor Task | Period: 500 ms
+[430241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":430241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 430241 ms | File size: 2333 bytes
+[430740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 430718
+Free heap: 195444 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=862 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=862 Storage errors=0 Rotations=4
+MQTT publish successes (QoS0)=862 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[440241 ms] Sensor Task | Period: 500 ms
+[440241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":440241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 440241 ms | File size: 2773 bytes
+[440740 ms] Heartbeat Task | Period: 1000 ms
+[450241 ms] Sensor Task | Period: 500 ms
+[450241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":450241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 450241 ms | File size: 3213 bytes
+[450740 ms] Heartbeat Task | Period: 1000 ms
+[460241 ms] Sensor Task | Period: 500 ms
+[460241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":460241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 460241 ms | File size: 3653 bytes
+[460740 ms] Heartbeat Task | Period: 1000 ms
+[470241 ms] Sensor Task | Period: 500 ms
+[470241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":470241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 470241 ms | File size: 4093 bytes
+[470740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[480241 ms] Sensor Task | Period: 500 ms
+[480241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":480241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 480241 ms | File size: 441 bytes
+[480740 ms] Heartbeat Task | Period: 1000 ms
+[490241 ms] Sensor Task | Period: 500 ms
+[490241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":490241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 490241 ms | File size: 881 bytes
+[490740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 490788
+Free heap: 193808 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=982 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=982 Storage errors=0 Rotations=5
+MQTT publish successes (QoS0)=982 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[500241 ms] Sensor Task | Period: 500 ms
+[500241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":500241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 500241 ms | File size: 1321 bytes
+[500740 ms] Heartbeat Task | Period: 1000 ms
+[510241 ms] Sensor Task | Period: 500 ms
+[510241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":510241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 510241 ms | File size: 1761 bytes
+[510740 ms] Heartbeat Task | Period: 1000 ms
+[520241 ms] Sensor Task | Period: 500 ms
+[520241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":520241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 520241 ms | File size: 2201 bytes
+[520740 ms] Heartbeat Task | Period: 1000 ms
+[530241 ms] Sensor Task | Period: 500 ms
+[530241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":530241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 530241 ms | File size: 2641 bytes
+[530740 ms] Heartbeat Task | Period: 1000 ms
+[540241 ms] Sensor Task | Period: 500 ms
+[540241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":540241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 540241 ms | File size: 3081 bytes
+[540740 ms] Heartbeat Task | Period: 1000 ms
+[550241 ms] Sensor Task | Period: 500 ms
+[550241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":550241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 550241 ms | File size: 3521 bytes
+[550740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 550877
+Free heap: 195444 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=1102 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=1102 Storage errors=0 Rotations=5
+MQTT publish successes (QoS0)=1102 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=0
+================================
+[560241 ms] Sensor Task | Period: 500 ms
+[560241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":560241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 560241 ms | File size: 3961 bytes
+[560740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[570241 ms] Sensor Task | Period: 500 ms
+[570241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":570241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 570241 ms | File size: 309 bytes
+[570740 ms] Heartbeat Task | Period: 1000 ms
+[580241 ms] Sensor Task | Period: 500 ms
+[580241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":580241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 580241 ms | File size: 749 bytes
+[580740 ms] Heartbeat Task | Period: 1000 ms
+[590241 ms] Sensor Task | Period: 500 ms
+[590241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":590241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 590241 ms | File size: 1189 bytes
+[590740 ms] Heartbeat Task | Period: 1000 ms
+[600241 ms] Sensor Task | Period: 500 ms
+[600241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":600241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 600241 ms | File size: 1629 bytes
+[600740 ms] Heartbeat Task | Period: 1000 ms
+[610241 ms] Sensor Task | Period: 500 ms
+[610241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":610241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 610241 ms | File size: 2069 bytes
+[610740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 610947
+Free heap: 195444 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=1222 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=1222 Storage errors=0 Rotations=6
+MQTT publish successes (QoS0)=1222 Publish failures=0
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=0
+Network: WiFi=UP MQTT=UP
+Pending queues: reporter=0 storage=0 MQTT=1
+================================
+[620241 ms] Sensor Task | Period: 500 ms
+[620241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":620241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 620241 ms | File size: 2509 bytes
+[620740 ms] Heartbeat Task | Period: 1000 ms
+[630241 ms] Sensor Task | Period: 500 ms
+[630241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":630241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 630241 ms | File size: 2949 bytes
+[630740 ms] Heartbeat Task | Period: 1000 ms
+[640241 ms] Sensor Task | Period: 500 ms
+[640241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":640241,"ax":0.00,"ay":0.00,"az":1.00} | Pending=0
+[LittleFS] Saved at 640241 ms | File size: 3389 bytes
+[640740 ms] Heartbeat Task | Period: 1000 ms
+[650241 ms] Sensor Task | Period: 500 ms
+[650241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 650241 ms | File size: 3829 bytes
+[650740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Publish failed - data retained
+[660241 ms] Sensor Task | Period: 500 ms
+[660241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 660241 ms | File size: 177 bytes
+[660740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[670241 ms] Sensor Task | Period: 500 ms
+[670241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 670241 ms | File size: 617 bytes
+[670740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 671070
+Free heap: 191276 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5556 bytes (observed margin OK)
+Samples=1343 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=0
+Logged=1342 Storage errors=0 Rotations=7
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=1
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=48
+================================
+[MQTT] Connecting to broker...
+[680241 ms] Sensor Task | Period: 500 ms
+[680241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 680241 ms | File size: 1057 bytes
+[680740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[690241 ms] Sensor Task | Period: 500 ms
+[690241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 690241 ms | File size: 1497 bytes
+[690740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[700241 ms] Sensor Task | Period: 500 ms
+[700241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 700241 ms | File size: 1937 bytes
+[MQTT] Connecting to broker...
+[700740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[710241 ms] Sensor Task | Period: 500 ms
+[710241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 710241 ms | File size: 2377 bytes
+[710740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[720241 ms] Sensor Task | Period: 500 ms
+[720241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 720241 ms | File size: 2817 bytes
+[720740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[730241 ms] Sensor Task | Period: 500 ms
+[730241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 730241 ms | File size: 3257 bytes
+[730740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 731175
+Free heap: 186920 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5536 bytes (observed margin OK)
+Samples=1463 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=48
+Logged=1462 Storage errors=0 Rotations=7
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=6
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[740241 ms] Sensor Task | Period: 500 ms
+[740241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 740241 ms | File size: 3697 bytes
+[740740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[750241 ms] Sensor Task | Period: 500 ms
+[750241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Log rotated
+[LittleFS] Saved at 750241 ms | File size: 45 bytes
+[750740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[760241 ms] Sensor Task | Period: 500 ms
+[760241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 760241 ms | File size: 485 bytes
+[MQTT] Connecting to broker...
+[760740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[770241 ms] Sensor Task | Period: 500 ms
+[770241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 770241 ms | File size: 925 bytes
+[770740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[780241 ms] Sensor Task | Period: 500 ms
+[780241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 780241 ms | File size: 1365 bytes
+[780740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[790241 ms] Sensor Task | Period: 500 ms
+[790241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 790241 ms | File size: 1805 bytes
+[790740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 791244
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5472 bytes (observed margin OK)
+Samples=1583 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=168
+Logged=1583 Storage errors=0 Rotations=8
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=11
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[800241 ms] Sensor Task | Period: 500 ms
+[800241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 800241 ms | File size: 2245 bytes
+[800740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[810241 ms] Sensor Task | Period: 500 ms
+[810241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 810241 ms | File size: 2685 bytes
+[810740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[820241 ms] Sensor Task | Period: 500 ms
+[820241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 820241 ms | File size: 3125 bytes
+[MQTT] Connecting to broker...
+[820740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[830241 ms] Sensor Task | Period: 500 ms
+[830241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 830241 ms | File size: 3565 bytes
+[830740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[840241 ms] Sensor Task | Period: 500 ms
+[840241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 840241 ms | File size: 4005 bytes
+[840740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[850241 ms] Sensor Task | Period: 500 ms
+[850241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 850241 ms | File size: 353 bytes
+[850740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 851314
+Free heap: 192336 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5472 bytes (observed margin OK)
+Samples=1703 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=288
+Logged=1703 Storage errors=0 Rotations=9
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=16
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[860241 ms] Sensor Task | Period: 500 ms
+[860241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 860241 ms | File size: 793 bytes
+[860740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[870241 ms] Sensor Task | Period: 500 ms
+[870241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 870241 ms | File size: 1233 bytes
+[870740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[880241 ms] Sensor Task | Period: 500 ms
+[880241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 880241 ms | File size: 1673 bytes
+[MQTT] Connecting to broker...
+[880740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[890241 ms] Sensor Task | Period: 500 ms
+[890241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 890241 ms | File size: 2113 bytes
+[890740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[900241 ms] Sensor Task | Period: 500 ms
+[900241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 900241 ms | File size: 2553 bytes
+[900740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[910241 ms] Sensor Task | Period: 500 ms
+[910241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 910241 ms | File size: 2993 bytes
+[910740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 911399
+Free heap: 192336 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5472 bytes (observed margin OK)
+Samples=1823 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=408
+Logged=1823 Storage errors=0 Rotations=9
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=21
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[920241 ms] Sensor Task | Period: 500 ms
+[920241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 920241 ms | File size: 3433 bytes
+[920740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[930241 ms] Sensor Task | Period: 500 ms
+[930241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 930241 ms | File size: 3873 bytes
+[930740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[940241 ms] Sensor Task | Period: 500 ms
+[940241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 940241 ms | File size: 221 bytes
+[MQTT] Connecting to broker...
+[940740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[950241 ms] Sensor Task | Period: 500 ms
+[950241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 950241 ms | File size: 661 bytes
+[950740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[960241 ms] Sensor Task | Period: 500 ms
+[960241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 960241 ms | File size: 1101 bytes
+[960740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[970241 ms] Sensor Task | Period: 500 ms
+[970241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 970241 ms | File size: 1541 bytes
+[970740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 971469
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5472 bytes (observed margin OK)
+Samples=1944 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=529
+Logged=1943 Storage errors=0 Rotations=10
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=26
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[980241 ms] Sensor Task | Period: 500 ms
+[980241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 980241 ms | File size: 1981 bytes
+[980740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[990241 ms] Sensor Task | Period: 500 ms
+[990241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 990241 ms | File size: 2421 bytes
+[990740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1000241 ms] Sensor Task | Period: 500 ms
+[1000241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1000241 ms | File size: 2862 bytes
+[MQTT] Connecting to broker...
+[1000740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1010241 ms] Sensor Task | Period: 500 ms
+[1010241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1010241 ms | File size: 3322 bytes
+[1010740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1020241 ms] Sensor Task | Period: 500 ms
+[1020241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1020241 ms | File size: 3782 bytes
+[1020740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[1030241 ms] Sensor Task | Period: 500 ms
+[1030241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1030241 ms | File size: 161 bytes
+[1030740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1031616
+Free heap: 186968 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5472 bytes (observed margin OK)
+Samples=2064 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=649
+Logged=2063 Storage errors=0 Rotations=11
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=31
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1040241 ms] Sensor Task | Period: 500 ms
+[1040241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1040241 ms | File size: 621 bytes
+[1040740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1050241 ms] Sensor Task | Period: 500 ms
+[1050241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1050241 ms | File size: 1081 bytes
+[1050740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1060241 ms] Sensor Task | Period: 500 ms
+[1060241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1060241 ms | File size: 1541 bytes
+[MQTT] Connecting to broker...
+[1060740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1070241 ms] Sensor Task | Period: 500 ms
+[1070241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1070241 ms | File size: 2001 bytes
+[1070740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1080241 ms] Sensor Task | Period: 500 ms
+[1080241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1080241 ms | File size: 2461 bytes
+[1080740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1090241 ms] Sensor Task | Period: 500 ms
+[1090241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1090241 ms | File size: 2921 bytes
+[1090740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1091697
+Free heap: 186964 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5472 bytes (observed margin OK)
+Samples=2184 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=769
+Logged=2183 Storage errors=0 Rotations=11
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=36
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1100241 ms] Sensor Task | Period: 500 ms
+[1100241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1100241 ms | File size: 3381 bytes
+[1100740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1110241 ms] Sensor Task | Period: 500 ms
+[1110241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1110241 ms | File size: 3841 bytes
+[1110740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[1120241 ms] Sensor Task | Period: 500 ms
+[1120241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1120241 ms | File size: 207 bytes
+[MQTT] Connecting to broker...
+[1120740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1130241 ms] Sensor Task | Period: 500 ms
+[1130241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1130241 ms | File size: 667 bytes
+[1130740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1140241 ms] Sensor Task | Period: 500 ms
+[1140241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1140241 ms | File size: 1127 bytes
+[1140740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1150241 ms] Sensor Task | Period: 500 ms
+[1150241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1150241 ms | File size: 1587 bytes
+[1150740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1151774
+Free heap: 192336 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5472 bytes (observed margin OK)
+Samples=2304 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=889
+Logged=2304 Storage errors=0 Rotations=12
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=41
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1160241 ms] Sensor Task | Period: 500 ms
+[1160241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1160241 ms | File size: 2047 bytes
+[1160740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1170241 ms] Sensor Task | Period: 500 ms
+[1170241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1170241 ms | File size: 2507 bytes
+[1170740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1180241 ms] Sensor Task | Period: 500 ms
+[1180241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1180241 ms | File size: 2967 bytes
+[MQTT] Connecting to broker...
+[1180740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1190241 ms] Sensor Task | Period: 500 ms
+[1190241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1190241 ms | File size: 3427 bytes
+[1190740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1200241 ms] Sensor Task | Period: 500 ms
+[1200241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1200241 ms | File size: 3887 bytes
+[1200740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[1210241 ms] Sensor Task | Period: 500 ms
+[1210241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1210241 ms | File size: 253 bytes
+[1210740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1211844
+Free heap: 192300 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5472 bytes (observed margin OK)
+Samples=2424 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=1009
+Logged=2424 Storage errors=0 Rotations=13
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=46
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1220241 ms] Sensor Task | Period: 500 ms
+[1220241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1220241 ms | File size: 713 bytes
+[1220740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1230241 ms] Sensor Task | Period: 500 ms
+[1230241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1230241 ms | File size: 1173 bytes
+[1230740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1240241 ms] Sensor Task | Period: 500 ms
+[1240241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1240241 ms | File size: 1633 bytes
+[MQTT] Connecting to broker...
+[1240740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1250241 ms] Sensor Task | Period: 500 ms
+[1250241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1250241 ms | File size: 2093 bytes
+[1250740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1260241 ms] Sensor Task | Period: 500 ms
+[1260241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1260241 ms | File size: 2553 bytes
+[1260740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1270241 ms] Sensor Task | Period: 500 ms
+[1270241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1270241 ms | File size: 3013 bytes
+[1270740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1271914
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5472 bytes (observed margin OK)
+Samples=2544 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=1129
+Logged=2544 Storage errors=0 Rotations=13
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=51
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1280241 ms] Sensor Task | Period: 500 ms
+[1280241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1280241 ms | File size: 3473 bytes
+[1280740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1290241 ms] Sensor Task | Period: 500 ms
+[1290241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1290241 ms | File size: 3933 bytes
+[1290740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1300241 ms] Sensor Task | Period: 500 ms
+[1300241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1300241 ms | File size: 299 bytes
+[MQTT] Connecting to broker...
+[1300740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1310241 ms] Sensor Task | Period: 500 ms
+[1310241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1310241 ms | File size: 759 bytes
+[1310740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1320241 ms] Sensor Task | Period: 500 ms
+[1320241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1320241 ms | File size: 1219 bytes
+[1320740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1330241 ms] Sensor Task | Period: 500 ms
+[1330241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1330241 ms | File size: 1679 bytes
+[1330740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1331984
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=2665 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=1250
+Logged=2664 Storage errors=0 Rotations=14
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=56
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1340241 ms] Sensor Task | Period: 500 ms
+[1340241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1340241 ms | File size: 2139 bytes
+[1340740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1350241 ms] Sensor Task | Period: 500 ms
+[1350241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1350241 ms | File size: 2599 bytes
+[1350740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1360241 ms] Sensor Task | Period: 500 ms
+[1360241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1360241 ms | File size: 3059 bytes
+[MQTT] Connecting to broker...
+[1360740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1370241 ms] Sensor Task | Period: 500 ms
+[1370241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1370241 ms | File size: 3519 bytes
+[1370740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1380241 ms] Sensor Task | Period: 500 ms
+[1380241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1380241 ms | File size: 3979 bytes
+[1380740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1390241 ms] Sensor Task | Period: 500 ms
+[1390241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1390241 ms | File size: 345 bytes
+[1390740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1392133
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=2785 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=1370
+Logged=2785 Storage errors=0 Rotations=15
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=61
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1400241 ms] Sensor Task | Period: 500 ms
+[1400241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1400241 ms | File size: 805 bytes
+[1400740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1410241 ms] Sensor Task | Period: 500 ms
+[1410241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1410241 ms | File size: 1265 bytes
+[1410740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1420241 ms] Sensor Task | Period: 500 ms
+[1420241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1420241 ms | File size: 1725 bytes
+[MQTT] Connecting to broker...
+[1420740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1430241 ms] Sensor Task | Period: 500 ms
+[1430241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1430241 ms | File size: 2185 bytes
+[1430740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1440241 ms] Sensor Task | Period: 500 ms
+[1440241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1440241 ms | File size: 2645 bytes
+[1440740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1450241 ms] Sensor Task | Period: 500 ms
+[1450241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1450241 ms | File size: 3105 bytes
+[1450740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1452212
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=300 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=2905 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=1490
+Logged=2905 Storage errors=0 Rotations=15
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=66
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1460241 ms] Sensor Task | Period: 500 ms
+[1460241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1460241 ms | File size: 3565 bytes
+[1460740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1470241 ms] Sensor Task | Period: 500 ms
+[1470241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1470241 ms | File size: 4025 bytes
+[1470740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1480241 ms] Sensor Task | Period: 500 ms
+[1480241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1480241 ms | File size: 391 bytes
+[MQTT] Connecting to broker...
+[1480740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1490241 ms] Sensor Task | Period: 500 ms
+[1490241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1490241 ms | File size: 851 bytes
+[1490741 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1500241 ms] Sensor Task | Period: 500 ms
+[1500241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1500241 ms | File size: 1311 bytes
+[1500740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1510241 ms] Sensor Task | Period: 500 ms
+[1510241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1510241 ms | File size: 1771 bytes
+[1510740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1512282
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=3025 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=1610
+Logged=3025 Storage errors=0 Rotations=16
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=71
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1520241 ms] Sensor Task | Period: 500 ms
+[1520241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1520241 ms | File size: 2231 bytes
+[1520740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1530241 ms] Sensor Task | Period: 500 ms
+[1530241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1530241 ms | File size: 2691 bytes
+[1530740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1540241 ms] Sensor Task | Period: 500 ms
+[1540241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1540241 ms | File size: 3151 bytes
+[MQTT] Connecting to broker...
+[1540740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1550241 ms] Sensor Task | Period: 500 ms
+[1550241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1550241 ms | File size: 3611 bytes
+[1550740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1560241 ms] Sensor Task | Period: 500 ms
+[1560241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1560241 ms | File size: 4071 bytes
+[1560740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1570241 ms] Sensor Task | Period: 500 ms
+[1570241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1570241 ms | File size: 437 bytes
+[1570740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1572352
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=3145 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=1730
+Logged=3145 Storage errors=0 Rotations=17
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=76
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1580241 ms] Sensor Task | Period: 500 ms
+[1580241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1580241 ms | File size: 897 bytes
+[1580740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1590241 ms] Sensor Task | Period: 500 ms
+[1590241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1590241 ms | File size: 1357 bytes
+[1590740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1600241 ms] Sensor Task | Period: 500 ms
+[1600241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1600241 ms | File size: 1817 bytes
+[MQTT] Connecting to broker...
+[1600740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1610241 ms] Sensor Task | Period: 500 ms
+[1610241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1610241 ms | File size: 2277 bytes
+[1610740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1620241 ms] Sensor Task | Period: 500 ms
+[1620241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1620241 ms | File size: 2737 bytes
+[1620740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1630241 ms] Sensor Task | Period: 500 ms
+[1630241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1630241 ms | File size: 3197 bytes
+[1630740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1632422
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=3265 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=1850
+Logged=3265 Storage errors=0 Rotations=17
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=81
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1640241 ms] Sensor Task | Period: 500 ms
+[1640241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1640241 ms | File size: 3657 bytes
+[1640740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1650241 ms] Sensor Task | Period: 500 ms
+[1650241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1650241 ms | File size: 4117 bytes
+[1650740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1660241 ms] Sensor Task | Period: 500 ms
+[1660241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1660241 ms | File size: 483 bytes
+[MQTT] Connecting to broker...
+[1660740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1670241 ms] Sensor Task | Period: 500 ms
+[1670241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1670241 ms | File size: 943 bytes
+[1670740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1680241 ms] Sensor Task | Period: 500 ms
+[1680241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1680241 ms | File size: 1403 bytes
+[1680740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1690241 ms] Sensor Task | Period: 500 ms
+[1690241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1690241 ms | File size: 1863 bytes
+[1690740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1692492
+Free heap: 192324 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=3386 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=1971
+Logged=3385 Storage errors=0 Rotations=18
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=86
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1700241 ms] Sensor Task | Period: 500 ms
+[1700241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1700241 ms | File size: 2323 bytes
+[1700740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1710241 ms] Sensor Task | Period: 500 ms
+[1710241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1710241 ms | File size: 2783 bytes
+[1710740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1720241 ms] Sensor Task | Period: 500 ms
+[1720241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1720241 ms | File size: 3243 bytes
+[MQTT] Connecting to broker...
+[1720740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1730241 ms] Sensor Task | Period: 500 ms
+[1730241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1730241 ms | File size: 3703 bytes
+[1730740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[LittleFS] Log rotated
+[1740241 ms] Sensor Task | Period: 500 ms
+[1740241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1740241 ms | File size: 69 bytes
+[1740740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1750241 ms] Sensor Task | Period: 500 ms
+[1750241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1750241 ms | File size: 529 bytes
+[1750740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1752645
+Free heap: 192336 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=3506 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=2091
+Logged=3506 Storage errors=0 Rotations=19
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=91
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1760241 ms] Sensor Task | Period: 500 ms
+[1760241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1760241 ms | File size: 989 bytes
+[1760740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1770241 ms] Sensor Task | Period: 500 ms
+[1770241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1770241 ms | File size: 1449 bytes
+[1770740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1780241 ms] Sensor Task | Period: 500 ms
+[1780241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1780241 ms | File size: 1909 bytes
+[MQTT] Connecting to broker...
+[1780740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1790241 ms] Sensor Task | Period: 500 ms
+[1790241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1790241 ms | File size: 2369 bytes
+[1790740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1800241 ms] Sensor Task | Period: 500 ms
+[1800241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1800241 ms | File size: 2829 bytes
+[1800740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1810241 ms] Sensor Task | Period: 500 ms
+[1810241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1810241 ms | File size: 3289 bytes
+[1810740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1812719
+Free heap: 192144 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=3626 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=2211
+Logged=3625 Storage errors=0 Rotations=19
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=96
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1820241 ms] Sensor Task | Period: 500 ms
+[1820241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1820241 ms | File size: 3749 bytes
+[1820740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[1830241 ms] Sensor Task | Period: 500 ms
+[1830241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1830241 ms | File size: 115 bytes
+[1830740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1840241 ms] Sensor Task | Period: 500 ms
+[1840241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1840241 ms | File size: 575 bytes
+[MQTT] Connecting to broker...
+[1840740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1850241 ms] Sensor Task | Period: 500 ms
+[1850241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1850241 ms | File size: 1035 bytes
+[1850740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1860241 ms] Sensor Task | Period: 500 ms
+[1860241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1860241 ms | File size: 1495 bytes
+[1860740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1870241 ms] Sensor Task | Period: 500 ms
+[1870241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1870241 ms | File size: 1955 bytes
+[1870740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1872804
+Free heap: 192184 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=3746 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=2331
+Logged=3745 Storage errors=0 Rotations=20
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=101
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1880241 ms] Sensor Task | Period: 500 ms
+[1880241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1880241 ms | File size: 2415 bytes
+[1880740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1890241 ms] Sensor Task | Period: 500 ms
+[1890241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1890241 ms | File size: 2875 bytes
+[1890740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1900241 ms] Sensor Task | Period: 500 ms
+[1900241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1900241 ms | File size: 3335 bytes
+[MQTT] Connecting to broker...
+[1900740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1910241 ms] Sensor Task | Period: 500 ms
+[1910241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1910241 ms | File size: 3795 bytes
+[1910740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1920241 ms] Sensor Task | Period: 500 ms
+[1920241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1920241 ms | File size: 161 bytes
+[1920740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1930241 ms] Sensor Task | Period: 500 ms
+[1930241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1930241 ms | File size: 621 bytes
+[1930740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1932929
+Free heap: 197544 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=3866 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=2451
+Logged=3866 Storage errors=0 Rotations=21
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=106
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1940241 ms] Sensor Task | Period: 500 ms
+[1940241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1940241 ms | File size: 1081 bytes
+[1940740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1950241 ms] Sensor Task | Period: 500 ms
+[1950241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1950241 ms | File size: 1541 bytes
+[1950740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1960241 ms] Sensor Task | Period: 500 ms
+[1960241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1960241 ms | File size: 2001 bytes
+[MQTT] Connecting to broker...
+[1960740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[1970241 ms] Sensor Task | Period: 500 ms
+[1970241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1970241 ms | File size: 2461 bytes
+[1970740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[1980241 ms] Sensor Task | Period: 500 ms
+[1980241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1980241 ms | File size: 2921 bytes
+[1980740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[1990241 ms] Sensor Task | Period: 500 ms
+[1990241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 1990241 ms | File size: 3381 bytes
+[1990740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 1992999
+Free heap: 197544 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=3987 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=2572
+Logged=3986 Storage errors=0 Rotations=21
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=111
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2000241 ms] Sensor Task | Period: 500 ms
+[2000241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2000241 ms | File size: 3841 bytes
+[2000740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[LittleFS] Log rotated
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2010241 ms] Sensor Task | Period: 500 ms
+[2010241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2010241 ms | File size: 207 bytes
+[2010740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2020241 ms] Sensor Task | Period: 500 ms
+[2020241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2020241 ms | File size: 667 bytes
+[MQTT] Connecting to broker...
+[2020740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2030241 ms] Sensor Task | Period: 500 ms
+[2030241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2030241 ms | File size: 1127 bytes
+[2030740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[2040241 ms] Sensor Task | Period: 500 ms
+[2040241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2040241 ms | File size: 1587 bytes
+[2040740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2050241 ms] Sensor Task | Period: 500 ms
+[2050241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2050241 ms | File size: 2047 bytes
+[2050740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2053116
+Free heap: 192184 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=4107 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=2692
+Logged=4106 Storage errors=0 Rotations=22
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=116
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2060241 ms] Sensor Task | Period: 500 ms
+[2060241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2060241 ms | File size: 2507 bytes
+[2060740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2070241 ms] Sensor Task | Period: 500 ms
+[2070241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2070241 ms | File size: 2967 bytes
+[2070740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2080241 ms] Sensor Task | Period: 500 ms
+[2080241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2080241 ms | File size: 3427 bytes
+[MQTT] Connecting to broker...
+[2080740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2090241 ms] Sensor Task | Period: 500 ms
+[2090241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2090241 ms | File size: 3887 bytes
+[2090740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[2100241 ms] Sensor Task | Period: 500 ms
+[2100241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2100241 ms | File size: 253 bytes
+[2100740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2110241 ms] Sensor Task | Period: 500 ms
+[2110241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2110241 ms | File size: 713 bytes
+[2110740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2113201
+Free heap: 197544 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=4227 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=2812
+Logged=4227 Storage errors=0 Rotations=23
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=121
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2120241 ms] Sensor Task | Period: 500 ms
+[2120241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2120241 ms | File size: 1173 bytes
+[2120740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2130241 ms] Sensor Task | Period: 500 ms
+[2130241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2130241 ms | File size: 1633 bytes
+[2130740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2140241 ms] Sensor Task | Period: 500 ms
+[2140241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2140241 ms | File size: 2093 bytes
+[MQTT] Connecting to broker...
+[2140740 ms] Heartbeat Task | Period: 999 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2150241 ms] Sensor Task | Period: 500 ms
+[2150241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2150241 ms | File size: 2553 bytes
+[2150740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2160241 ms] Sensor Task | Period: 500 ms
+[2160241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Connection failed: state=-2
+[LittleFS] Saved at 2160241 ms | File size: 3013 bytes
+[2160740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2170241 ms] Sensor Task | Period: 500 ms
+[2170241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2170241 ms | File size: 3473 bytes
+[2170740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2173272
+Free heap: 197548 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=4347 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=2932
+Logged=4347 Storage errors=0 Rotations=23
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=126
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2180241 ms] Sensor Task | Period: 500 ms
+[2180241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2180241 ms | File size: 3933 bytes
+[2180740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2190241 ms] Sensor Task | Period: 500 ms
+[2190241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2190241 ms | File size: 299 bytes
+[2190740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2200241 ms] Sensor Task | Period: 500 ms
+[2200241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2200241 ms | File size: 759 bytes
+[2200740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2210241 ms] Sensor Task | Period: 500 ms
+[2210241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2210241 ms | File size: 1219 bytes
+[2210740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2220241 ms] Sensor Task | Period: 500 ms
+[2220241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Connection failed: state=-2
+[LittleFS] Saved at 2220241 ms | File size: 1679 bytes
+[2220740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2230241 ms] Sensor Task | Period: 500 ms
+[2230241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2230241 ms | File size: 2139 bytes
+[2230740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2233342
+Free heap: 197548 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=4467 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=3052
+Logged=4467 Storage errors=0 Rotations=24
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=131
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2240241 ms] Sensor Task | Period: 500 ms
+[2240241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2240241 ms | File size: 2599 bytes
+[2240740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2250241 ms] Sensor Task | Period: 500 ms
+[2250241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2250241 ms | File size: 3059 bytes
+[2250740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2260241 ms] Sensor Task | Period: 500 ms
+[2260241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2260241 ms | File size: 3519 bytes
+[2260740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2270241 ms] Sensor Task | Period: 500 ms
+[2270241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2270241 ms | File size: 3979 bytes
+[2270740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[2280241 ms] Sensor Task | Period: 500 ms
+[2280241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2280241 ms | File size: 345 bytes
+[MQTT] Connection failed: state=-2
+[2280740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2290241 ms] Sensor Task | Period: 500 ms
+[2290241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2290241 ms | File size: 805 bytes
+[2290740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2293412
+Free heap: 197548 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=4587 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=3172
+Logged=4587 Storage errors=0 Rotations=25
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=136
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2300241 ms] Sensor Task | Period: 500 ms
+[2300241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2300241 ms | File size: 1265 bytes
+[2300740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2310241 ms] Sensor Task | Period: 500 ms
+[2310241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2310241 ms | File size: 1725 bytes
+[2310740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2320241 ms] Sensor Task | Period: 500 ms
+[2320241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2320241 ms | File size: 2185 bytes
+[2320740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2330241 ms] Sensor Task | Period: 500 ms
+[2330241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2330241 ms | File size: 2645 bytes
+[2330740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2340241 ms] Sensor Task | Period: 500 ms
+[2340241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Connection failed: state=-2
+[LittleFS] Saved at 2340241 ms | File size: 3105 bytes
+[2340740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2350241 ms] Sensor Task | Period: 500 ms
+[2350241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2350241 ms | File size: 3565 bytes
+[2350740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2353482
+Free heap: 197548 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=4708 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=3293
+Logged=4707 Storage errors=0 Rotations=25
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=141
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2360241 ms] Sensor Task | Period: 500 ms
+[2360241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2360241 ms | File size: 4025 bytes
+[2360740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2370241 ms] Sensor Task | Period: 500 ms
+[2370241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2370241 ms | File size: 391 bytes
+[2370740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2380241 ms] Sensor Task | Period: 500 ms
+[2380241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2380241 ms | File size: 851 bytes
+[2380740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2390241 ms] Sensor Task | Period: 500 ms
+[2390241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2390241 ms | File size: 1311 bytes
+[2390740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2400241 ms] Sensor Task | Period: 500 ms
+[2400241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Connection failed: state=-2
+[LittleFS] Saved at 2400241 ms | File size: 1771 bytes
+[2400740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2410241 ms] Sensor Task | Period: 500 ms
+[2410241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2410241 ms | File size: 2231 bytes
+[2410740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2413651
+Free heap: 192188 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=4828 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=3413
+Logged=4827 Storage errors=0 Rotations=26
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=146
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2420241 ms] Sensor Task | Period: 500 ms
+[2420241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2420241 ms | File size: 2691 bytes
+[2420740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2430241 ms] Sensor Task | Period: 500 ms
+[2430241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2430241 ms | File size: 3151 bytes
+[2430740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2440241 ms] Sensor Task | Period: 500 ms
+[2440241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2440241 ms | File size: 3611 bytes
+[2440740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2450241 ms] Sensor Task | Period: 500 ms
+[2450241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2450241 ms | File size: 4071 bytes
+[2450740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2460241 ms] Sensor Task | Period: 500 ms
+[2460241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2460241 ms | File size: 437 bytes
+[MQTT] Connection failed: state=-2
+[2460740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2470241 ms] Sensor Task | Period: 500 ms
+[2470241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2470241 ms | File size: 897 bytes
+[2470740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2473746
+Free heap: 197548 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=4948 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=3533
+Logged=4948 Storage errors=0 Rotations=27
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=151
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2480241 ms] Sensor Task | Period: 500 ms
+[2480241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2480241 ms | File size: 1357 bytes
+[2480740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2490241 ms] Sensor Task | Period: 500 ms
+[2490241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2490241 ms | File size: 1817 bytes
+[2490740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2500241 ms] Sensor Task | Period: 500 ms
+[2500241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2500241 ms | File size: 2277 bytes
+[2500740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2510241 ms] Sensor Task | Period: 500 ms
+[2510241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2510241 ms | File size: 2737 bytes
+[2510740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2520241 ms] Sensor Task | Period: 500 ms
+[2520241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2520241 ms | File size: 3197 bytes
+[MQTT] Connection failed: state=-2
+[2520740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2530241 ms] Sensor Task | Period: 500 ms
+[2530241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2530241 ms | File size: 3657 bytes
+[2530740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2533816
+Free heap: 197548 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=5068 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=3653
+Logged=5068 Storage errors=0 Rotations=27
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=156
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2540241 ms] Sensor Task | Period: 500 ms
+[2540241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2540241 ms | File size: 4117 bytes
+[2540740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2550241 ms] Sensor Task | Period: 500 ms
+[2550241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2550241 ms | File size: 483 bytes
+[2550740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2560241 ms] Sensor Task | Period: 500 ms
+[2560241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2560241 ms | File size: 943 bytes
+[2560740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2570241 ms] Sensor Task | Period: 500 ms
+[2570241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2570241 ms | File size: 1403 bytes
+[2570740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2580241 ms] Sensor Task | Period: 500 ms
+[2580241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2580241 ms | File size: 1863 bytes
+[MQTT] Connection failed: state=-2
+[2580740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2590241 ms] Sensor Task | Period: 500 ms
+[2590241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2590241 ms | File size: 2323 bytes
+[2590740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2593890
+Free heap: 197548 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=5188 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=3773
+Logged=5188 Storage errors=0 Rotations=28
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=161
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2600241 ms] Sensor Task | Period: 500 ms
+[2600241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2600241 ms | File size: 2783 bytes
+[2600740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2610241 ms] Sensor Task | Period: 500 ms
+[2610241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2610241 ms | File size: 3243 bytes
+[2610740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2620241 ms] Sensor Task | Period: 500 ms
+[2620241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2620241 ms | File size: 3703 bytes
+[2620740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[LittleFS] Log rotated
+[2630241 ms] Sensor Task | Period: 500 ms
+[2630241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2630241 ms | File size: 69 bytes
+[2630740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2640241 ms] Sensor Task | Period: 500 ms
+[2640241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2640241 ms | File size: 529 bytes
+[MQTT] Connection failed: state=-2
+[2640740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2650241 ms] Sensor Task | Period: 500 ms
+[2650241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2650241 ms | File size: 989 bytes
+[2650740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2653960
+Free heap: 197544 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=5309 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=3894
+Logged=5308 Storage errors=0 Rotations=29
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=166
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2660241 ms] Sensor Task | Period: 500 ms
+[2660241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2660241 ms | File size: 1449 bytes
+[2660740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2670241 ms] Sensor Task | Period: 500 ms
+[2670241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2670241 ms | File size: 1909 bytes
+[2670740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2680241 ms] Sensor Task | Period: 500 ms
+[2680241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2680241 ms | File size: 2369 bytes
+[2680740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2690241 ms] Sensor Task | Period: 500 ms
+[2690241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2690241 ms | File size: 2829 bytes
+[2690740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2700241 ms] Sensor Task | Period: 500 ms
+[2700241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2700241 ms | File size: 3289 bytes
+[MQTT] Connection failed: state=-2
+[2700740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2710241 ms] Sensor Task | Period: 500 ms
+[2710241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2710241 ms | File size: 3749 bytes
+[2710740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2714112
+Free heap: 192188 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=5429 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=4014
+Logged=5428 Storage errors=0 Rotations=29
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=171
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[2720241 ms] Sensor Task | Period: 500 ms
+[2720241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2720241 ms | File size: 115 bytes
+[2720740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2730241 ms] Sensor Task | Period: 500 ms
+[2730241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2730241 ms | File size: 575 bytes
+[2730740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2740241 ms] Sensor Task | Period: 500 ms
+[2740241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2740241 ms | File size: 1035 bytes
+[2740740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2750241 ms] Sensor Task | Period: 500 ms
+[2750241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2750241 ms | File size: 1495 bytes
+[2750740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2760241 ms] Sensor Task | Period: 500 ms
+[2760241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2760241 ms | File size: 1955 bytes
+[MQTT] Connection failed: state=-2
+[2760740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2770241 ms] Sensor Task | Period: 500 ms
+[2770241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2770241 ms | File size: 2415 bytes
+[2770740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2774198
+Free heap: 197544 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=5549 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=4134
+Logged=5549 Storage errors=0 Rotations=30
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=176
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2780241 ms] Sensor Task | Period: 500 ms
+[2780241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2780241 ms | File size: 2875 bytes
+[2780740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2790241 ms] Sensor Task | Period: 500 ms
+[2790241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2790241 ms | File size: 3335 bytes
+[2790740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2800241 ms] Sensor Task | Period: 500 ms
+[2800241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2800241 ms | File size: 3795 bytes
+[2800740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2810241 ms] Sensor Task | Period: 500 ms
+[2810241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2810241 ms | File size: 161 bytes
+[2810740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2820241 ms] Sensor Task | Period: 500 ms
+[2820241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2820241 ms | File size: 621 bytes
+[MQTT] Connection failed: state=-2
+[2820740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2830241 ms] Sensor Task | Period: 500 ms
+[2830241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2830241 ms | File size: 1081 bytes
+[2830740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2834270
+Free heap: 197544 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=5669 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=4254
+Logged=5669 Storage errors=0 Rotations=31
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=181
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2840241 ms] Sensor Task | Period: 500 ms
+[2840241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2840241 ms | File size: 1541 bytes
+[2840740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2850241 ms] Sensor Task | Period: 500 ms
+[2850241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2850241 ms | File size: 2001 bytes
+[2850740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2860241 ms] Sensor Task | Period: 500 ms
+[2860241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2860241 ms | File size: 2461 bytes
+[2860740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2870241 ms] Sensor Task | Period: 500 ms
+[2870241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2870241 ms | File size: 2921 bytes
+[2870740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2880241 ms] Sensor Task | Period: 500 ms
+[2880241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2880241 ms | File size: 3381 bytes
+[MQTT] Connection failed: state=-2
+[2880740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2890241 ms] Sensor Task | Period: 500 ms
+[2890241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2890241 ms | File size: 3841 bytes
+[2890740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2894340
+Free heap: 197548 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=5789 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=4374
+Logged=5789 Storage errors=0 Rotations=31
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=186
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[LittleFS] Log rotated
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2900241 ms] Sensor Task | Period: 500 ms
+[2900241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2900241 ms | File size: 207 bytes
+[2900740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2910241 ms] Sensor Task | Period: 500 ms
+[2910241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2910241 ms | File size: 667 bytes
+[2910740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2920241 ms] Sensor Task | Period: 500 ms
+[2920241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2920241 ms | File size: 1127 bytes
+[2920740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2930241 ms] Sensor Task | Period: 500 ms
+[2930241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2930241 ms | File size: 1587 bytes
+[2930740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2940241 ms] Sensor Task | Period: 500 ms
+[2940241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2940241 ms | File size: 2047 bytes
+[MQTT] Connection failed: state=-2
+[2940740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2950241 ms] Sensor Task | Period: 500 ms
+[2950241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2950241 ms | File size: 2507 bytes
+[2950740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 2954410
+Free heap: 197548 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=5909 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=4494
+Logged=5909 Storage errors=0 Rotations=32
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=191
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[2960241 ms] Sensor Task | Period: 500 ms
+[2960241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2960241 ms | File size: 2967 bytes
+[2960740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[2970241 ms] Sensor Task | Period: 500 ms
+[2970241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2970241 ms | File size: 3427 bytes
+[2970740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2980241 ms] Sensor Task | Period: 500 ms
+[2980241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2980241 ms | File size: 3887 bytes
+[2980740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[2990241 ms] Sensor Task | Period: 500 ms
+[2990241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2990241 ms | File size: 253 bytes
+[2990740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3000241 ms] Sensor Task | Period: 500 ms
+[3000241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3000241 ms | File size: 713 bytes
+[MQTT] Connection failed: state=-2
+[3000740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3010241 ms] Sensor Task | Period: 500 ms
+[3010241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3010241 ms | File size: 1173 bytes
+[3010740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3014480
+Free heap: 197544 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=6030 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=4615
+Logged=6029 Storage errors=0 Rotations=33
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=196
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3020241 ms] Sensor Task | Period: 500 ms
+[3020241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3020241 ms | File size: 1633 bytes
+[3020740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3030241 ms] Sensor Task | Period: 500 ms
+[3030241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3030241 ms | File size: 2093 bytes
+[3030740 ms] Heartbeat Task | Period: 999 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3040241 ms] Sensor Task | Period: 500 ms
+[3040241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3040241 ms | File size: 2553 bytes
+[3040740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3050241 ms] Sensor Task | Period: 500 ms
+[3050241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3050241 ms | File size: 3013 bytes
+[3050740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3060241 ms] Sensor Task | Period: 500 ms
+[3060241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3060241 ms | File size: 3473 bytes
+[MQTT] Connection failed: state=-2
+[3060740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3070241 ms] Sensor Task | Period: 500 ms
+[3070241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3070241 ms | File size: 3933 bytes
+[3070740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[LittleFS] Log rotated
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3074598
+Free heap: 192152 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=6150 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=4735
+Logged=6149 Storage errors=0 Rotations=34
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=201
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3080241 ms] Sensor Task | Period: 500 ms
+[3080241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3080241 ms | File size: 299 bytes
+[3080740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3090241 ms] Sensor Task | Period: 500 ms
+[3090241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3090241 ms | File size: 759 bytes
+[3090740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3100241 ms] Sensor Task | Period: 500 ms
+[3100241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3100241 ms | File size: 1219 bytes
+[3100740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3110241 ms] Sensor Task | Period: 500 ms
+[3110241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3110241 ms | File size: 1679 bytes
+[3110740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3120241 ms] Sensor Task | Period: 500 ms
+[3120241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3120241 ms | File size: 2139 bytes
+[MQTT] Connection failed: state=-2
+[3120740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3130241 ms] Sensor Task | Period: 500 ms
+[3130241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3130241 ms | File size: 2599 bytes
+[3130740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3134696
+Free heap: 195940 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=6270 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=4855
+Logged=6269 Storage errors=0 Rotations=34
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=206
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3140241 ms] Sensor Task | Period: 500 ms
+[3140241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3140241 ms | File size: 3059 bytes
+[3140740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3150241 ms] Sensor Task | Period: 500 ms
+[3150241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3150241 ms | File size: 3519 bytes
+[3150740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3160241 ms] Sensor Task | Period: 500 ms
+[3160241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3160241 ms | File size: 3979 bytes
+[3160740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3170241 ms] Sensor Task | Period: 500 ms
+[3170241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3170241 ms | File size: 345 bytes
+[3170740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3180241 ms] Sensor Task | Period: 500 ms
+[3180241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3180241 ms | File size: 805 bytes
+[MQTT] Connection failed: state=-2
+[3180740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3190241 ms] Sensor Task | Period: 500 ms
+[3190241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3190241 ms | File size: 1265 bytes
+[3190740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3194772
+Free heap: 197512 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=6390 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=4975
+Logged=6390 Storage errors=0 Rotations=35
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=211
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3200241 ms] Sensor Task | Period: 500 ms
+[3200241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3200241 ms | File size: 1725 bytes
+[3200740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3210241 ms] Sensor Task | Period: 500 ms
+[3210241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3210241 ms | File size: 2185 bytes
+[3210740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3220241 ms] Sensor Task | Period: 500 ms
+[3220241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3220241 ms | File size: 2645 bytes
+[3220740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3230241 ms] Sensor Task | Period: 500 ms
+[3230241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3230241 ms | File size: 3105 bytes
+[3230740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3240241 ms] Sensor Task | Period: 500 ms
+[3240241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3240241 ms | File size: 3565 bytes
+[MQTT] Connection failed: state=-2
+[3240740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3250241 ms] Sensor Task | Period: 500 ms
+[3250241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3250241 ms | File size: 4025 bytes
+[3250740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[LittleFS] Log rotated
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3254843
+Free heap: 197512 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=6510 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=5095
+Logged=6510 Storage errors=0 Rotations=36
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=216
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3260241 ms] Sensor Task | Period: 500 ms
+[3260241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3260241 ms | File size: 391 bytes
+[3260740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3270241 ms] Sensor Task | Period: 500 ms
+[3270241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3270241 ms | File size: 851 bytes
+[3270740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3280241 ms] Sensor Task | Period: 500 ms
+[3280241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3280241 ms | File size: 1311 bytes
+[3280740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3290241 ms] Sensor Task | Period: 500 ms
+[3290241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3290241 ms | File size: 1771 bytes
+[3290740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3300241 ms] Sensor Task | Period: 500 ms
+[3300241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3300241 ms | File size: 2231 bytes
+[MQTT] Connection failed: state=-2
+[3300740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3310241 ms] Sensor Task | Period: 500 ms
+[3310241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3310241 ms | File size: 2691 bytes
+[3310740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3314913
+Free heap: 197512 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=6630 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=5215
+Logged=6630 Storage errors=0 Rotations=36
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=221
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3320241 ms] Sensor Task | Period: 500 ms
+[3320241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3320241 ms | File size: 3151 bytes
+[3320740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3330241 ms] Sensor Task | Period: 500 ms
+[3330241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3330241 ms | File size: 3611 bytes
+[3330740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3340241 ms] Sensor Task | Period: 500 ms
+[3340241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3340241 ms | File size: 4071 bytes
+[3340740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3350241 ms] Sensor Task | Period: 500 ms
+[3350241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3350241 ms | File size: 437 bytes
+[3350740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3360241 ms] Sensor Task | Period: 500 ms
+[3360241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3360241 ms | File size: 897 bytes
+[MQTT] Connection failed: state=-2
+[3360740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3370241 ms] Sensor Task | Period: 500 ms
+[3370241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3370241 ms | File size: 1357 bytes
+[3370740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3374983
+Free heap: 197512 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=6751 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=5336
+Logged=6750 Storage errors=0 Rotations=37
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=226
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3380241 ms] Sensor Task | Period: 500 ms
+[3380241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3380241 ms | File size: 1817 bytes
+[3380740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3390241 ms] Sensor Task | Period: 500 ms
+[3390241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3390241 ms | File size: 2277 bytes
+[3390740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3400241 ms] Sensor Task | Period: 500 ms
+[3400241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3400241 ms | File size: 2737 bytes
+[3400740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3410241 ms] Sensor Task | Period: 500 ms
+[3410241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3410241 ms | File size: 3197 bytes
+[3410740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3420241 ms] Sensor Task | Period: 500 ms
+[3420241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3420241 ms | File size: 3657 bytes
+[MQTT] Connection failed: state=-2
+[3420740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3430241 ms] Sensor Task | Period: 500 ms
+[3430241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3430241 ms | File size: 4117 bytes
+[3430740 ms] Heartbeat Task | Period: 1000 ms
+[LittleFS] Log rotated
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3435142
+Free heap: 197512 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=6871 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=5456
+Logged=6871 Storage errors=0 Rotations=38
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=231
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3440241 ms] Sensor Task | Period: 500 ms
+[3440241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3440241 ms | File size: 483 bytes
+[3440740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3450241 ms] Sensor Task | Period: 500 ms
+[3450241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3450241 ms | File size: 943 bytes
+[3450740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3460241 ms] Sensor Task | Period: 500 ms
+[3460241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3460241 ms | File size: 1403 bytes
+[3460740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3470241 ms] Sensor Task | Period: 500 ms
+[3470241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3470241 ms | File size: 1863 bytes
+[3470740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3480241 ms] Sensor Task | Period: 500 ms
+[3480241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3480241 ms | File size: 2323 bytes
+[MQTT] Connection failed: state=-2
+[3480740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3490241 ms] Sensor Task | Period: 500 ms
+[3490241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3490241 ms | File size: 2783 bytes
+[3490740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3495213
+Free heap: 197512 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=6991 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=5576
+Logged=6991 Storage errors=0 Rotations=38
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=236
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3500241 ms] Sensor Task | Period: 500 ms
+[3500241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3500241 ms | File size: 3243 bytes
+[3500740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3510241 ms] Sensor Task | Period: 500 ms
+[3510241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3510241 ms | File size: 3703 bytes
+[3510740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[LittleFS] Log rotated
+[3520241 ms] Sensor Task | Period: 500 ms
+[3520241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3520241 ms | File size: 69 bytes
+[3520740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3530241 ms] Sensor Task | Period: 500 ms
+[3530241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3530241 ms | File size: 529 bytes
+[3530740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3540241 ms] Sensor Task | Period: 500 ms
+[3540241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3540241 ms | File size: 989 bytes
+[MQTT] Connection failed: state=-2
+[3540740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3550241 ms] Sensor Task | Period: 500 ms
+[3550241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3550241 ms | File size: 1449 bytes
+[3550740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3555283
+Free heap: 197512 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=7111 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=5696
+Logged=7111 Storage errors=0 Rotations=39
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=241
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3560241 ms] Sensor Task | Period: 500 ms
+[3560241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3560241 ms | File size: 1909 bytes
+[3560740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3570241 ms] Sensor Task | Period: 500 ms
+[3570241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3570241 ms | File size: 2369 bytes
+[3570740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3580241 ms] Sensor Task | Period: 500 ms
+[3580241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3580241 ms | File size: 2829 bytes
+[3580740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3590241 ms] Sensor Task | Period: 500 ms
+[3590241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3590241 ms | File size: 3289 bytes
+[3590740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3600241 ms] Sensor Task | Period: 500 ms
+[3600241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3600241 ms | File size: 3749 bytes
+[MQTT] Connection failed: state=-2
+[3600740 ms] Heartbeat Task | Period: 1000 ms
+
+===== ONE HOUR SOAK SUMMARY =====
+Elapsed ms: 3600353
+Free heap: 197512 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=7201 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=5786
+Logged=7201 Storage errors=0 Rotations=39
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=245
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[3610241 ms] Sensor Task | Period: 500 ms
+[3610241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3610241 ms | File size: 115 bytes
+[3610740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3620241 ms] Sensor Task | Period: 500 ms
+[3620241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3620241 ms | File size: 575 bytes
+[3620740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[MQTT] Connecting to broker...
+[3630241 ms] Sensor Task | Period: 500 ms
+[3630241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3630241 ms | File size: 1035 bytes
+[3630740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3640241 ms] Sensor Task | Period: 500 ms
+[3640241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3640241 ms | File size: 1495 bytes
+[3640740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3650241 ms] Sensor Task | Period: 500 ms
+[3650241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3650241 ms | File size: 1955 bytes
+[3650740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3660241 ms] Sensor Task | Period: 500 ms
+[3660241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3660241 ms | File size: 2415 bytes
+[3660740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3660423
+Free heap: 197480 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=7321 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=5906
+Logged=7321 Storage errors=0 Rotations=40
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=250
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3670241 ms] Sensor Task | Period: 500 ms
+[3670241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3670241 ms | File size: 2875 bytes
+[3670740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3680241 ms] Sensor Task | Period: 500 ms
+[3680241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3680241 ms | File size: 3335 bytes
+[3680740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+[MQTT] Buffer full - reading dropped
+[3690241 ms] Sensor Task | Period: 500 ms
+[3690241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3690241 ms | File size: 3795 bytes
+[3690740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Connection failed: state=-2
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[3700241 ms] Sensor Task | Period: 500 ms
+[3700241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3700241 ms | File size: 161 bytes
+[3700740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[MQTT] Connection failed: state=-2
+[3710241 ms] Sensor Task | Period: 500 ms
+[3710241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3710241 ms | File size: 621 bytes
+[3710740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connecting to broker...
+[MQTT] Buffer full - reading dropped
+[3720241 ms] Sensor Task | Period: 500 ms
+[3720241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3720241 ms | File size: 1081 bytes
+[3720740 ms] Heartbeat Task | Period: 1000 ms
+[MQTT] Connection failed: state=-2
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3720493
+Free heap: 197480 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=7442 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=6027
+Logged=7441 Storage errors=0 Rotations=41
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=0 MQTT connect failures=255
+Network: WiFi=UP MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[WiFi] Connection lost
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3730241 ms] Sensor Task | Period: 500 ms
+[3730241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3730241 ms | File size: 1541 bytes
+[3730740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3740241 ms] Sensor Task | Period: 500 ms
+[3740241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3740241 ms | File size: 2001 bytes
+[3740740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3750241 ms] Sensor Task | Period: 500 ms
+[3750241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3750241 ms | File size: 2461 bytes
+[3750740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3760241 ms] Sensor Task | Period: 500 ms
+[3760241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3760241 ms | File size: 2921 bytes
+[3760740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3770241 ms] Sensor Task | Period: 500 ms
+[3770241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3770241 ms | File size: 3381 bytes
+[3770740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3780241 ms] Sensor Task | Period: 500 ms
+[3780241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3780241 ms | File size: 3841 bytes
+[3780740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3780608
+Free heap: 192060 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=7562 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=6147
+Logged=7561 Storage errors=0 Rotations=41
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=6 MQTT connect failures=255
+Network: WiFi=DOWN MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[WiFi] Retry, status=0
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[3790241 ms] Sensor Task | Period: 500 ms
+[3790241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3790241 ms | File size: 207 bytes
+[3790740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3800241 ms] Sensor Task | Period: 500 ms
+[3800241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3800241 ms | File size: 667 bytes
+[3800740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3810241 ms] Sensor Task | Period: 500 ms
+[3810241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3810241 ms | File size: 1127 bytes
+[3810740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3820241 ms] Sensor Task | Period: 500 ms
+[3820241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3820241 ms | File size: 1587 bytes
+[3820740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3830241 ms] Sensor Task | Period: 500 ms
+[3830241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3830241 ms | File size: 2047 bytes
+[3830740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3840241 ms] Sensor Task | Period: 500 ms
+[3840241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3840241 ms | File size: 2507 bytes
+[3840740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3840731
+Free heap: 197332 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=7682 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=6267
+Logged=7682 Storage errors=0 Rotations=42
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=12 MQTT connect failures=255
+Network: WiFi=DOWN MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3850241 ms] Sensor Task | Period: 500 ms
+[3850241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3850241 ms | File size: 2967 bytes
+[3850740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3860241 ms] Sensor Task | Period: 500 ms
+[3860241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3860241 ms | File size: 3427 bytes
+[3860740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3870241 ms] Sensor Task | Period: 500 ms
+[3870241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3870241 ms | File size: 3887 bytes
+[3870740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[3880241 ms] Sensor Task | Period: 500 ms
+[3880241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3880241 ms | File size: 253 bytes
+[3880740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3890241 ms] Sensor Task | Period: 500 ms
+[3890241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3890241 ms | File size: 713 bytes
+[3890740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3900241 ms] Sensor Task | Period: 500 ms
+[3900241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3900241 ms | File size: 1173 bytes
+[3900740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3900809
+Free heap: 197332 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=7802 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=6387
+Logged=7802 Storage errors=0 Rotations=43
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=18 MQTT connect failures=255
+Network: WiFi=DOWN MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3910241 ms] Sensor Task | Period: 500 ms
+[3910241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3910241 ms | File size: 1633 bytes
+[3910740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3920241 ms] Sensor Task | Period: 500 ms
+[3920241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3920241 ms | File size: 2093 bytes
+[3920740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3930241 ms] Sensor Task | Period: 500 ms
+[3930241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3930241 ms | File size: 2553 bytes
+[3930740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3940241 ms] Sensor Task | Period: 500 ms
+[3940241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3940241 ms | File size: 3013 bytes
+[3940740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3950241 ms] Sensor Task | Period: 500 ms
+[3950241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3950241 ms | File size: 3473 bytes
+[3950740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3960241 ms] Sensor Task | Period: 500 ms
+[3960241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3960241 ms | File size: 3933 bytes
+[3960740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 3960928
+Free heap: 197328 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=7922 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=6507
+Logged=7922 Storage errors=0 Rotations=43
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=24 MQTT connect failures=255
+Network: WiFi=DOWN MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[WiFi] Retry, status=0
+[LittleFS] Log rotated
+[MQTT] Buffer full - reading dropped
+[3970241 ms] Sensor Task | Period: 500 ms
+[3970241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3970241 ms | File size: 299 bytes
+[3970740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3980241 ms] Sensor Task | Period: 500 ms
+[3980241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3980241 ms | File size: 759 bytes
+[3980740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[3990241 ms] Sensor Task | Period: 500 ms
+[3990241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3990241 ms | File size: 1219 bytes
+[3990740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[4000241 ms] Sensor Task | Period: 500 ms
+[4000241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 4000241 ms | File size: 1679 bytes
+[4000740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[4010241 ms] Sensor Task | Period: 500 ms
+[4010241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 4010241 ms | File size: 2139 bytes
+[4010740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[4020241 ms] Sensor Task | Period: 500 ms
+[4020241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 4020241 ms | File size: 2599 bytes
+[4020740 ms] Heartbeat Task | Period: 1000 ms
+
+===== MEMORY HEALTH REPORT =====
+Elapsed ms: 4020998
+Free heap: 197332 | Minimum free heap: 183356 bytes
+Sensor: allocated=4096, minimum unused=2448 bytes (observed margin OK)
+Heartbeat: allocated=2048, minimum unused=264 bytes (LOW MARGIN)
+Reporter: allocated=3072, minimum unused=852 bytes (observed margin OK)
+Button: allocated=3072, minimum unused=2560 bytes (observed margin OK)
+Logger: allocated=4096, minimum unused=1496 bytes (observed margin OK)
+MQTT: allocated=8192, minimum unused=5376 bytes (observed margin OK)
+Samples=8043 Sensor errors=0
+Queue drops: reporter=0 storage=0 MQTT=6628
+Logged=8042 Storage errors=0 Rotations=44
+MQTT publish successes (QoS0)=1295 Publish failures=1
+Reconnects: WiFi=0 MQTT=0 | WiFi retries=30 MQTT connect failures=255
+Network: WiFi=DOWN MQTT=DOWN
+Pending queues: reporter=0 storage=0 MQTT=120
+================================
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[4030241 ms] Sensor Task | Period: 500 ms
+[4030241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 4030241 ms | File size: 3059 bytes
+[4030740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[4040241 ms] Sensor Task | Period: 500 ms
+[4040241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 4040241 ms | File size: 3519 bytes
+[4040740 ms] Heartbeat Task | Period: 1000 ms
+[WiFi] Retry, status=0
+[MQTT] Buffer full - reading dropped
+[4050241 ms] Sensor Task | Period: 500 ms
+[4050241 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 4050241 ms | File size: 3979 bytes
+[4050740 ms] Heartbeat Task | Period: 1000 ms
+
+
+
+

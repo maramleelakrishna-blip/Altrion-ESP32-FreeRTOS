@@ -1,0 +1,493 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+Arduino ESP32 Core: 4.0.0
+[BOOT] Reset reason: 1
+E (29) task_wdt: esp_task_wdt_init(517): TWDT already initialized
+[WDT] Watchdog configured successfully
+[WDT] Timeout: 10000 ms
+================================
+Altrion FreeRTOS Sensor Hub
+Week 4 - Reliability and Demo
+================================
+E (143) esp_littlefs: ../managed_components/joltwallet__littlefs/src/littlefs/lfs.c:1383:error: Corrupted dir pair at {0x0, 0x1}
+
+E (152) esp_littlefs: mount failed,  (-84)
+E (156) esp_littlefs: Failed to initialize LittleFS
+[LittleFS] Mounted successfully
+Total storage: 2031616 bytes
+Used storage: 8192 bytes
+[I2C] MPU6050 detected
+[I2C] MPU6050 wake status: 0
+[WDT] Sensor task registered
+[1735 ms] Heartbeat Task | Period: 0 ms
+[1736 ms] Sensor Task | Period: 0 ms
+[1736 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Logger task started
+All six tasks started successfully
+Button interrupt enabled
+[LittleFS] Saved at 1736 ms | File size: 43 bytes
+[MQTT] Network task started
+[2235 ms] Sensor Task | Period: 499 ms
+[2235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2235 ms | File size: 63 bytes
+[2735 ms] Heartbeat Task | Period: 1000 ms
+[2735 ms] Sensor Task | Period: 500 ms
+[2735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 2735 ms | File size: 83 bytes
+[3235 ms] Sensor Task | Period: 500 ms
+[3235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3235 ms | File size: 103 bytes
+[3735 ms] Heartbeat Task | Period: 1000 ms
+[3735 ms] Sensor Task | Period: 500 ms
+[3735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 3735 ms | File size: 123 bytes
+[4235 ms] Sensor Task | Period: 500 ms
+[4235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 4235 ms | File size: 143 bytes
+[4735 ms] Heartbeat Task | Period: 1000 ms
+[4735 ms] Sensor Task | Period: 500 ms
+[4735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 4735 ms | File size: 163 bytes
+[WiFi] Connected successfully
+[MQTT] Connecting to broker...
+[5235 ms] Sensor Task | Period: 500 ms
+[5235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 5235 ms | File size: 183 bytes
+[5735 ms] Heartbeat Task | Period: 1000 ms
+[5735 ms] Sensor Task | Period: 500 ms
+[5735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 5735 ms | File size: 203 bytes
+[6235 ms] Sensor Task | Period: 500 ms
+[6235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Broker connected
+[LittleFS] Saved at 6235 ms | File size: 223 bytes
+[6735 ms] Heartbeat Task | Period: 1000 ms
+[6735 ms] Sensor Task | Period: 500 ms
+[6735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 6735 ms | File size: 243 bytes
+[MQTT] Published: {"timestamp":1736,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 10
+[MQTT] Published: {"timestamp":2235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 9
+[MQTT] Published: {"timestamp":2735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 8
+[7235 ms] Sensor Task | Period: 500 ms
+[7235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":3235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 8
+[LittleFS] Saved at 7235 ms | File size: 263 bytes
+[MQTT] Published: {"timestamp":3735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 7
+[MQTT] Published: {"timestamp":4235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 6
+[MQTT] Published: {"timestamp":4735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 5
+[MQTT] Published: {"timestamp":5235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 4
+[7735 ms] Heartbeat Task | Period: 1000 ms
+[7735 ms] Sensor Task | Period: 500 ms
+[7735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":5735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 4
+[LittleFS] Saved at 7735 ms | File size: 283 bytes
+[MQTT] Published: {"timestamp":6235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 3
+[MQTT] Published: {"timestamp":6735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 2
+[MQTT] Published: {"timestamp":7235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 1
+[MQTT] Published: {"timestamp":7735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[8235 ms] Sensor Task | Period: 500 ms
+[8235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":8235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 8235 ms | File size: 303 bytes
+[8735 ms] Heartbeat Task | Period: 1000 ms
+[8735 ms] Sensor Task | Period: 500 ms
+[8735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":8735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 8735 ms | File size: 323 bytes
+[9235 ms] Sensor Task | Period: 500 ms
+[9235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":9235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 9235 ms | File size: 343 bytes
+[9735 ms] Heartbeat Task | Period: 1000 ms
+[9735 ms] Sensor Task | Period: 500 ms
+[9735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":9735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 9735 ms | File size: 363 bytes
+[10235 ms] Sensor Task | Period: 500 ms
+[10235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":10235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 10235 ms | File size: 384 bytes
+[10735 ms] Heartbeat Task | Period: 1000 ms
+[10735 ms] Sensor Task | Period: 500 ms
+[10735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":10735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 10735 ms | File size: 405 bytes
+[11235 ms] Sensor Task | Period: 500 ms
+[11235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":11235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 11235 ms | File size: 426 bytes
+[11735 ms] Heartbeat Task | Period: 1000 ms
+[11735 ms] Sensor Task | Period: 500 ms
+[11735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":11735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 11735 ms | File size: 447 bytes
+[12235 ms] Sensor Task | Period: 500 ms
+[12235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":12235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 12235 ms | File size: 468 bytes
+[12735 ms] Heartbeat Task | Period: 1000 ms
+[12735 ms] Sensor Task | Period: 500 ms
+[12735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":12735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 12735 ms | File size: 489 bytes
+[13235 ms] Sensor Task | Period: 500 ms
+[13235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 13235 ms | File size: 510 bytes
+[MQTT] Published: {"timestamp":13235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[13735 ms] Heartbeat Task | Period: 1000 ms
+[13735 ms] Sensor Task | Period: 500 ms
+[13735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":13735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 13735 ms | File size: 531 bytes
+[14235 ms] Sensor Task | Period: 500 ms
+[14235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":14235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 14235 ms | File size: 552 bytes
+[14735 ms] Heartbeat Task | Period: 1000 ms
+[14735 ms] Sensor Task | Period: 500 ms
+[14735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":14735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 14735 ms | File size: 573 bytes
+[15235 ms] Sensor Task | Period: 500 ms
+[15235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":15235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 15235 ms | File size: 594 bytes
+[15735 ms] Heartbeat Task | Period: 1000 ms
+[15735 ms] Sensor Task | Period: 500 ms
+[15735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":15735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 15735 ms | File size: 615 bytes
+[16235 ms] Sensor Task | Period: 500 ms
+[16235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":16235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 16235 ms | File size: 636 bytes
+[16735 ms] Heartbeat Task | Period: 1000 ms
+[16735 ms] Sensor Task | Period: 500 ms
+[16735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":16735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 16735 ms | File size: 657 bytes
+[17235 ms] Sensor Task | Period: 500 ms
+[17235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 17235 ms | File size: 678 bytes
+[MQTT] Published: {"timestamp":17235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[17735 ms] Heartbeat Task | Period: 1000 ms
+[17735 ms] Sensor Task | Period: 500 ms
+[17735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 17735 ms | File size: 699 bytes
+[MQTT] Published: {"timestamp":17735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[18235 ms] Sensor Task | Period: 500 ms
+[18235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 18235 ms | File size: 720 bytes
+[MQTT] Published: {"timestamp":18235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[18735 ms] Heartbeat Task | Period: 1000 ms
+[18735 ms] Sensor Task | Period: 500 ms
+[18735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 18735 ms | File size: 741 bytes
+[MQTT] Published: {"timestamp":18735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[19235 ms] Sensor Task | Period: 500 ms
+[19235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":19235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 19235 ms | File size: 762 bytes
+[19735 ms] Heartbeat Task | Period: 1000 ms
+[19735 ms] Sensor Task | Period: 500 ms
+[19735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":19735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 19735 ms | File size: 783 bytes
+[20235 ms] Sensor Task | Period: 500 ms
+[20235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":20235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 20235 ms | File size: 804 bytes
+[20735 ms] Heartbeat Task | Period: 1000 ms
+[20735 ms] Sensor Task | Period: 500 ms
+[20735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":20735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 20735 ms | File size: 825 bytes
+[21235 ms] Sensor Task | Period: 500 ms
+[21235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":21235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 21235 ms | File size: 846 bytes
+[21735 ms] Heartbeat Task | Period: 1000 ms
+[21735 ms] Sensor Task | Period: 500 ms
+[21735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":21735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 21735 ms | File size: 867 bytes
+[22235 ms] Sensor Task | Period: 500 ms
+[22235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":22235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 22235 ms | File size: 888 bytes
+[22735 ms] Heartbeat Task | Period: 1000 ms
+[22735 ms] Sensor Task | Period: 500 ms
+[22735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":22735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 22735 ms | File size: 909 bytes
+[23235 ms] Sensor Task | Period: 500 ms
+[23235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":23235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 23235 ms | File size: 930 bytes
+[23735 ms] Heartbeat Task | Period: 1000 ms
+[23735 ms] Sensor Task | Period: 500 ms
+[23735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":23735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 23735 ms | File size: 951 bytes
+[24235 ms] Sensor Task | Period: 500 ms
+[24235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":24235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 24235 ms | File size: 972 bytes
+[24735 ms] Heartbeat Task | Period: 1000 ms
+[24735 ms] Sensor Task | Period: 500 ms
+[24735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":24735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 24735 ms | File size: 993 bytes
+[25235 ms] Sensor Task | Period: 500 ms
+[25235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":25235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 25235 ms | File size: 1014 bytes
+[25735 ms] Heartbeat Task | Period: 1000 ms
+[25735 ms] Sensor Task | Period: 500 ms
+[25735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":25735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 25735 ms | File size: 1035 bytes
+[26235 ms] Sensor Task | Period: 500 ms
+[26235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":26235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 26235 ms | File size: 1056 bytes
+[26735 ms] Heartbeat Task | Period: 1000 ms
+[26735 ms] Sensor Task | Period: 500 ms
+[26735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 26735 ms | File size: 1077 bytes
+[MQTT] Published: {"timestamp":26735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[27235 ms] Sensor Task | Period: 500 ms
+[27235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":27235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 27235 ms | File size: 1098 bytes
+[27735 ms] Heartbeat Task | Period: 1000 ms
+[27735 ms] Sensor Task | Period: 500 ms
+[27735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":27735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 27735 ms | File size: 1119 bytes
+[28235 ms] Sensor Task | Period: 500 ms
+[28235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":28235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 28235 ms | File size: 1140 bytes
+[28735 ms] Heartbeat Task | Period: 1000 ms
+[28735 ms] Sensor Task | Period: 500 ms
+[28735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":28735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 28735 ms | File size: 1161 bytes
+[29235 ms] Sensor Task | Period: 500 ms
+[29235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":29235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 29235 ms | File size: 1182 bytes
+[29735 ms] Heartbeat Task | Period: 1000 ms
+[29735 ms] Sensor Task | Period: 500 ms
+[29735 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":29735,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 29735 ms | File size: 1203 bytes
+[30235 ms] Sensor Task | Period: 500 ms
+[TEST] Simulating sensor task hang
+[30235 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":30235,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 30235 ms | File size: 1224 bytes
+[30735 ms] Heartbeat Task | Period: 1000 ms
+[31735 ms] Heartbeat Task | Period: 1000 ms
+[32735 ms] Heartbeat Task | Period: 1000 ms
+[33735 ms] Heartbeat Task | Period: 1000 ms
+[34735 ms] Heartbeat Task | Period: 1000 ms
+[35735 ms] Heartbeat Task | Period: 1000 ms
+[36735 ms] Heartbeat Task | Period: 1000 ms
+[37735 ms] Heartbeat Task | Period: 1000 ms
+[38735 ms] Heartbeat Task | Period: 1000 ms
+[39735 ms] Heartbeat Task | Period: 1000 ms
+E (41135) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:
+E (41135) task_wdt:  - Sensor (CPU 0/1)
+E (41135) task_wdt: Tasks currently running:
+E (41135) task_wdt: CPU 0: Heartbeat
+E (41135) task_wdt: CPU 1: IDLE1
+E (41135) task_wdt: Print CPU 0 (current core) backtrace
+
+
+Backtrace: 0x400E1AA0:0x3FFC03AC |<-CORRUPTED
+
+E (41135) task_wdt: Aborting.
+E (41135) task_wdt: Print CPU 1 backtrace
+
+
+
+
+Backtrace: 0x4008ae07:0x3ffcc880 0x4018d9c3:0x3ffcc8a0 0x4018efb3:0x3ffcc8c0 0x4018e25a:0x3ffcc8e0
+
+
+
+
+ELF file SHA256: be6217f94
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+Arduino ESP32 Core: 4.0.0
+[BOOT] Reset reason: 6
+E (71) task_wdt: esp_task_wdt_init(517): TWDT already initialized
+[WDT] Watchdog configured successfully
+[WDT] Timeout: 10000 ms
+================================
+Altrion FreeRTOS Sensor Hub
+Week 4 - Reliability and Demo
+================================
+[LittleFS] Mounted successfully
+Total storage: 2031616 bytes
+Used storage: 12288 bytes
+[I2C] MPU6050 detected
+[I2C] MPU6050 wake status: 0
+[WDT] Sensor task registered
+[42061 ms] Heartbeat Task | Period: 0 ms
+[42062 ms] Sensor Task | Period: 0 ms
+[42062 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Logger task started
+All six tasks started successfully
+Button interrupt enabled
+[LittleFS] Saved at 42062 ms | File size: 1245 bytes
+[MQTT] Network task started
+[42561 ms] Sensor Task | Period: 499 ms
+[42561 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 42561 ms | File size: 1266 bytes
+[43061 ms] Heartbeat Task | Period: 1000 ms
+[43061 ms] Sensor Task | Period: 500 ms
+[43061 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 43061 ms | File size: 1287 bytes
+[43561 ms] Sensor Task | Period: 500 ms
+[43561 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 43561 ms | File size: 1308 bytes
+[44061 ms] Heartbeat Task | Period: 1000 ms
+[44061 ms] Sensor Task | Period: 500 ms
+[44061 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[WiFi] Connected successfully
+[MQTT] Connecting to broker...
+[LittleFS] Saved at 44061 ms | File size: 1329 bytes
+[44561 ms] Sensor Task | Period: 500 ms
+[44561 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 44561 ms | File size: 1350 bytes
+[45061 ms] Heartbeat Task | Period: 1000 ms
+[45061 ms] Sensor Task | Period: 500 ms
+[45061 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 45061 ms | File size: 1371 bytes
+[MQTT] Broker connected
+[45561 ms] Sensor Task | Period: 500 ms
+[45561 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[LittleFS] Saved at 45561 ms | File size: 1392 bytes
+[MQTT] Published: {"timestamp":42062,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 7
+[MQTT] Published: {"timestamp":42561,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 6
+[MQTT] Published: {"timestamp":43061,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 5
+[MQTT] Published: {"timestamp":43561,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 4
+[46061 ms] Heartbeat Task | Period: 1000 ms
+[46061 ms] Sensor Task | Period: 500 ms
+[46061 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":44061,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 4
+[LittleFS] Saved at 46061 ms | File size: 1413 bytes
+[MQTT] Published: {"timestamp":44561,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 3
+[MQTT] Published: {"timestamp":45061,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 2
+[MQTT] Published: {"timestamp":45561,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 1
+[46561 ms] Sensor Task | Period: 500 ms
+[46561 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":46061,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 1
+[LittleFS] Saved at 46561 ms | File size: 1434 bytes
+[MQTT] Published: {"timestamp":46561,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[47061 ms] Heartbeat Task | Period: 1000 ms
+[47061 ms] Sensor Task | Period: 500 ms
+[47061 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":47061,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+[LittleFS] Saved at 47061 ms | File size: 1455 bytes
+[47561 ms] Sensor Task | Period: 500 ms
+[47561 ms] Queue received: X=0.00 Y=0.00 Z=1.00 g
+[MQTT] Published: {"timestamp":47561,"ax":0.00,"ay":0.00,"az":1.00}
+[MQTT] Buffered readings: 0
+
+
+
+
